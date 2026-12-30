@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('input[type=number]').forEach(el=>{el.addEventListener('change',()=>{if(el.min!==''&&Number(el.value)<Number(el.min))el.value=el.min;if(el.max!==''&&Number(el.value)>Number(el.max))el.value=el.max;});});});

@@ -1,0 +1,29 @@
+http://127.0.0.1:5000/dashboard
+
+Step 1: VS Code open karo
+- VS Code open karo.
+- CareerPath_AI project folder open karo.
+Step 2: Terminal open karo
+Keyboard se `Ctrl + `` press karo.
+Step 3: Virtual Environment activate karo
+Terminal mein ye command likho:
+.\venv\Scripts\Activate.ps1
+
+
+Terminal mein (venv) dikhna chahiye.
+Step 4: Website run karo
+$env:DATABASE_URL="mysql+pymysql://root:Medicare%40123@localhost:3306/careerpath_ai"
+
+
+Uske baad:
+python app.py
+
+
+Step 5: Website open karo
+Chrome mein ye address kholo:
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" color="success">CareerPath AI</title>
+  http://127.0.0.1:5000
+  <button block onClick={() => GenUI.openUrl("http://127.0.0.1:5000")}>Open Website <icon name="external-link" size="xs"/></button>
+</box>

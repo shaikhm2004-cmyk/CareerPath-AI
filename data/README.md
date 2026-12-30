@@ -1,0 +1,1 @@
+The application currently generates reproducible synthetic training data inside ml_engine.py. Do not interpret synthetic labels as real placement outcomes. For an institutional study, place an approved anonymized dataset here and implement a documented data-loading pipeline.
